@@ -4,6 +4,8 @@
 
 <h1 align="center">MailSenpai MCP server</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mailsenpai-mailsenpai-mcp-de674984/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mailsenpai-mailsenpai-mcp-de674984)
+
 <p align="center">
   Manage MailSenpai email marketing from your AI assistant: lists, subscribers, segments, templates, draft campaigns and campaign stats.
 </p>
