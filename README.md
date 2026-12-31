@@ -1,16 +1,10 @@
-<p align="center">
-  <img src="assets/logo.png" alt="MailSenpai logo" width="128" height="128">
-</p>
-
 <h1 align="center">MailSenpai MCP server</h1>
 
 <p align="center">
   Manage MailSenpai email marketing from your AI assistant: lists, subscribers, segments, templates, draft campaigns and campaign stats.
 </p>
 
-<p align="center">
-  <a href="https://glama.ai/mcp/connectors/com.mailsenpai/mcp"><img src="https://glama.ai/mcp/connectors/com.mailsenpai/mcp/badges/score.svg" alt="MailSenpai MCP connector on Glama"></a>
-</p>
+[MailSenpai MCP connector on Glama](https://glama.ai/mcp/connectors/com.mailsenpai/mcp)
 
 This is the official MCP server of [MailSenpai](https://www.mailsenpai.com/), an email marketing platform made in Italy with servers and data in the EU. It is a **hosted, remote MCP server**: there is nothing to install or run locally.
 
@@ -147,18 +141,9 @@ Then run `/mcp auth mailsenpai` to sign in.
 
 ### Other MCP clients
 
-Add a remote MCP server with the URL `https://mcp.mailsenpai.com/mcp`. Clients that only support local (stdio) servers can use a bridge such as [`mcp-remote`](https://www.npmjs.com/package/mcp-remote):
+Add `https://mcp.mailsenpai.com/mcp` as a remote MCP server with Streamable HTTP and sign in to MailSenpai. If your client supports only local (stdio) servers, follow your client's documentation for remote HTTP support or bridging.
 
-```json
-{
-  "mcpServers": {
-    "mailsenpai": {
-      "command": "npx",
-      "args": ["-y", "mcp-remote", "https://mcp.mailsenpai.com/mcp"]
-    }
-  }
-}
-```
+The Claude Code plugin uses the remote HTTP connection. It declares no local command, hook, or installer.
 
 ## Disconnect
 
@@ -172,6 +157,7 @@ Remove the connector from your AI client's settings. Issued access expires on it
 | `.mcp.json` | Remote HTTP configuration for compatible MCP clients |
 | `mcp.json` | Agent Plugins 1.0.0 configuration, using the `streamable-http` transport |
 | `.claude-plugin/plugin.json` | Claude Code plugin manifest |
+| `.claude-plugin/icon.png` | MailSenpai icon for the Claude directory listing |
 | `.cursor-plugin/plugin.json` | Cursor plugin manifest |
 | `plugin.json` | Agent Plugins manifest for catalog discovery and compatible clients |
 | `gemini-extension.json` | Gemini CLI extension manifest |
